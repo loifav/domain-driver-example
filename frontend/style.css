@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; padding: 18px; }
+.container { max-width: 900px; margin: 0 auto; }
+.row { display: flex; gap: 20px; }
+.col { flex: 1; }
+button { margin-left: 8px; }
+pre { background: #f7f7f7; padding: 10px; }
