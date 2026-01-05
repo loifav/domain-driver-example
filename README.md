@@ -14,7 +14,7 @@ The architecture follows DDD principles with clean separation:
 
 The domain model represents the core entities and value objects in the system.
 
-![Domain](image.png)
+![Domain](DDD.png)
 
 ## How to Run
 
